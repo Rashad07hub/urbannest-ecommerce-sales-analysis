@@ -1,0 +1,112 @@
+product_id,product_name,category,sub_category,unit_cost,list_price
+P100,Studio Chair 1,Furniture,Chairs,83.73,132.13
+P101,Modern Chair 2,Furniture,Chairs,76.35,150.51
+P102,Modern Chair 3,Furniture,Chairs,107.45,157.25
+P103,Essential Chair 4,Furniture,Chairs,124.27,257.67
+P104,Coastal Chair 5,Furniture,Chairs,137.12,252.11
+P105,Urban Chair 6,Furniture,Chairs,176.66,251.82
+P106,Urban Chair 7,Furniture,Chairs,147.92,237.04
+P107,Cozy Table 1,Furniture,Tables,202.8,361.56
+P108,Nordic Table 2,Furniture,Tables,134.88,213.87
+P109,Modern Table 3,Furniture,Tables,92.28,135.48
+P110,Classic Table 4,Furniture,Tables,146.14,283.51
+P111,Modern Table 5,Furniture,Tables,126.51,228.01
+P112,Rustic Table 6,Furniture,Tables,93.21,146.61
+P113,Urban Table 7,Furniture,Tables,232.5,324.59
+P114,Coastal Table 8,Furniture,Tables,143.48,251.22
+P115,Modern Bookcase 1,Furniture,Bookcases,117.32,251.14
+P116,Coastal Bookcase 2,Furniture,Bookcases,107.04,157.3
+P117,Classic Bookcase 3,Furniture,Bookcases,56.1,84.15
+P118,Nordic Bookcase 4,Furniture,Bookcases,87.52,162.31
+P119,Classic Bookcase 5,Furniture,Bookcases,159.06,243.01
+P120,Rustic Bookcase 6,Furniture,Bookcases,74.4,124.19
+P121,Urban Bookcase 7,Furniture,Bookcases,130.29,197.52
+P122,Urban Bookcase 8,Furniture,Bookcases,185.43,314.89
+P123,Rustic Sofa 1,Furniture,Sofas,248.01,356.62
+P124,Coastal Sofa 2,Furniture,Sofas,300.57,653.13
+P125,Nordic Sofa 3,Furniture,Sofas,275.3,607.8
+P126,Modern Sofa 4,Furniture,Sofas,496.71,758.94
+P127,Coastal Sofa 5,Furniture,Sofas,357.19,771.86
+P128,Urban Sofa 6,Furniture,Sofas,215.76,420.72
+P129,Urban Sofa 7,Furniture,Sofas,513.36,1035.67
+P130,Luxe Lamp 1,Decor,Lamps,66.64,124.67
+P131,Coastal Lamp 2,Decor,Lamps,30.39,41.38
+P132,Cozy Lamp 3,Decor,Lamps,54.01,81.93
+P133,Modern Lamp 4,Decor,Lamps,58.85,110.35
+P134,Studio Lamp 5,Decor,Lamps,36.55,71.07
+P135,Coastal Lamp 6,Decor,Lamps,49.98,110.24
+P136,Rustic Wall Art 1,Decor,Wall Art,44.5,59.7
+P137,Studio Wall Art 2,Decor,Wall Art,60.87,120.25
+P138,Cozy Wall Art 3,Decor,Wall Art,69.36,131.05
+P139,Essential Wall Art 4,Decor,Wall Art,71.42,150.12
+P140,Classic Wall Art 5,Decor,Wall Art,54.14,73.09
+P141,Classic Wall Art 6,Decor,Wall Art,41.22,82.53
+P142,Studio Wall Art 7,Decor,Wall Art,87.18,138.67
+P143,Cozy Wall Art 8,Decor,Wall Art,45.48,90.92
+P144,Coastal Rug 1,Decor,Rugs,58.89,91.83
+P145,Urban Rug 2,Decor,Rugs,135.99,231.07
+P146,Luxe Rug 3,Decor,Rugs,257.19,357.28
+P147,Modern Rug 4,Decor,Rugs,76.0,120.18
+P148,Urban Rug 5,Decor,Rugs,134.11,181.78
+P149,Studio Rug 6,Decor,Rugs,33.45,67.11
+P150,Luxe Candle 1,Decor,Candles,22.62,34.37
+P151,Cozy Candle 2,Decor,Candles,8.37,11.22
+P152,Studio Candle 3,Decor,Candles,9.67,19.37
+P153,Studio Candle 4,Decor,Candles,7.39,9.97
+P154,Rustic Candle 5,Decor,Candles,6.8,13.08
+P155,Urban Candle 6,Decor,Candles,7.44,15.39
+P156,Luxe Cookware 1,Kitchen,Cookware,109.12,155.71
+P157,Studio Cookware 2,Kitchen,Cookware,67.45,99.32
+P158,Coastal Cookware 3,Kitchen,Cookware,125.27,177.09
+P159,Nordic Cookware 4,Kitchen,Cookware,122.29,200.1
+P160,Essential Cookware 5,Kitchen,Cookware,22.51,35.07
+P161,Essential Cookware 6,Kitchen,Cookware,14.9,27.88
+P162,Coastal Dinnerware 1,Kitchen,Dinnerware,32.98,63.98
+P163,Essential Dinnerware 2,Kitchen,Dinnerware,55.93,103.24
+P164,Luxe Dinnerware 3,Kitchen,Dinnerware,58.36,104.66
+P165,Cozy Dinnerware 4,Kitchen,Dinnerware,14.61,23.66
+P166,Luxe Dinnerware 5,Kitchen,Dinnerware,15.79,25.91
+P167,Modern Dinnerware 6,Kitchen,Dinnerware,22.25,43.23
+P168,Essential Appliance 1,Kitchen,Appliances,114.01,241.43
+P169,Essential Appliance 2,Kitchen,Appliances,96.27,143.39
+P170,Nordic Appliance 3,Kitchen,Appliances,162.46,236.0
+P171,Rustic Appliance 4,Kitchen,Appliances,232.39,352.8
+P172,Modern Appliance 5,Kitchen,Appliances,151.68,230.62
+P173,Coastal Appliance 6,Kitchen,Appliances,165.88,305.83
+P174,Urban Storage 1,Kitchen,Storage,24.66,40.3
+P175,Modern Storage 2,Kitchen,Storage,29.19,45.83
+P176,Urban Storage 3,Kitchen,Storage,22.33,31.86
+P177,Coastal Storage 4,Kitchen,Storage,6.27,13.85
+P178,Studio Storage 5,Kitchen,Storage,10.92,17.19
+P179,Urban Storage 6,Kitchen,Storage,16.02,24.53
+P180,Modern Storage 7,Kitchen,Storage,32.01,45.92
+P181,Urban Storage 8,Kitchen,Storage,9.8,15.06
+P182,Studio Sheet 1,Bedding,Sheets,37.11,71.81
+P183,Cozy Sheet 2,Bedding,Sheets,49.7,80.79
+P184,Luxe Sheet 3,Bedding,Sheets,16.16,32.95
+P185,Urban Sheet 4,Bedding,Sheets,53.75,83.37
+P186,Studio Sheet 5,Bedding,Sheets,30.77,67.38
+P187,Rustic Sheet 6,Bedding,Sheets,89.06,133.0
+P188,Cozy Sheet 7,Bedding,Sheets,82.5,119.34
+P189,Essential Pillow 1,Bedding,Pillows,16.1,23.39
+P190,Essential Pillow 2,Bedding,Pillows,25.01,47.53
+P191,Essential Pillow 3,Bedding,Pillows,36.48,54.58
+P192,Studio Pillow 4,Bedding,Pillows,28.4,42.0
+P193,Urban Pillow 5,Bedding,Pillows,20.54,36.01
+P194,Modern Pillow 6,Bedding,Pillows,21.0,28.49
+P195,Coastal Pillow 7,Bedding,Pillows,7.53,16.42
+P196,Classic Pillow 8,Bedding,Pillows,28.25,37.77
+P197,Coastal Duvet 1,Bedding,Duvets,90.84,179.96
+P198,Modern Duvet 2,Bedding,Duvets,72.41,130.84
+P199,Rustic Duvet 3,Bedding,Duvets,82.34,141.2
+P200,Urban Duvet 4,Bedding,Duvets,91.78,126.53
+P201,Urban Duvet 5,Bedding,Duvets,139.57,216.27
+P202,Studio Duvet 6,Bedding,Duvets,68.01,111.95
+P203,Studio Duvet 7,Bedding,Duvets,65.62,121.11
+P204,Luxe Duvet 8,Bedding,Duvets,100.72,157.4
+P205,Essential Mattress Topper 1,Bedding,Mattress Toppers,65.02,114.03
+P206,Essential Mattress Topper 2,Bedding,Mattress Toppers,159.76,238.73
+P207,Coastal Mattress Topper 3,Bedding,Mattress Toppers,170.9,239.1
+P208,Modern Mattress Topper 4,Bedding,Mattress Toppers,90.76,144.5
+P209,Essential Mattress Topper 5,Bedding,Mattress Toppers,123.35,200.53
+P210,Modern Mattress Topper 6,Bedding,Mattress Toppers,107.32,143.32
